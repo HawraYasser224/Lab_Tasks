@@ -10,7 +10,7 @@ I used AI tools across the lab tasks in this repository as a learning and produc
 ## Summary of Usage Across Labs
 | Lab / Task Area | AI Tool Used | Purpose of Use | Verification & Modifications |
 | :--- | :--- | :--- | :--- |
-| All Labs in Repository | AI Assistant | Understanding concepts, troubleshooting errors, and reviewing code/structure | Tested locally, adjusted to requirements, and verified manually |
+| All Labs in Repository |Gemini | Understanding concepts, troubleshooting errors, and reviewing code/structure | Tested locally, adjusted to requirements, and verified manually |
 
 ## Notes
 - No code or output was submitted blindly without testing and review.

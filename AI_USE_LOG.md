@@ -4,8 +4,8 @@
 **Repository:** `https://github.com/HawraYasser224/Lab_Tasks`  
 **Scope:** All lab tasks and assignments in this repository
 
-## Declaration & Overview
-I used AI tools across the lab tasks in this repository as a learning and productivity aid (such as clarifying concepts, debugging errors, reviewing code structure). All final code, implementations, and lab submissions were reviewed, tested, and verified by me.
+## Declaration 
+I confirm that this lab work is my own, my repository is accessible to the instructor, and any AI help is honestly recorded in my AI Use Log. I understand that if the instructor finds any of these statements is not true, this lab will receive a grade of 0.
 
 ## Summary of Usage Across Labs
 | Lab / Task Area | AI Tool Used | Purpose of Use | Verification & Modifications |
